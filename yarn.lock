@@ -29,15 +29,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@apollo/client@npm:4.3.7":
-  version: 4.3.7
-  resolution: "@apollo/client@npm:4.3.7"
+"@apollo/client@npm:4.3.11":
+  version: 4.3.11
+  resolution: "@apollo/client@npm:4.3.11"
   dependencies:
     "@graphql-typed-document-node/core": ^3.1.1
     "@wry/caches": ^1.0.0
     "@wry/equality": ^0.5.6
     "@wry/trie": ^0.5.0
-    graphql-tag: ^2.12.6
+    graphql-tag: ^2.13.0
     optimism: ^0.18.0
     tslib: ^2.3.0
   peerDependencies:
@@ -56,7 +56,7 @@ __metadata:
       optional: true
     subscriptions-transport-ws:
       optional: true
-  checksum: ebdad20aadb9f1e36380ca60048f2d34ef2749cfe3ee3545e2097cd0028a424553b49f4d43c532111a14fefd4a44a5db2263c53df9cbfbf5e4df71b942d995d3
+  checksum: 44091b722b0fd1c918153a9fa353c5790d004d7de4e39403eb4a494084c622680c180c65cf4c6c8692546f3dc820d6fe6cba8a9902c798f537a5adb7f1abe59b
   languageName: node
   linkType: hard
 
@@ -3587,14 +3587,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphql-tag@npm:^2.12.6":
-  version: 2.12.6
-  resolution: "graphql-tag@npm:2.12.6"
+"graphql-tag@npm:^2.13.0":
+  version: 2.13.0
+  resolution: "graphql-tag@npm:2.13.0"
   dependencies:
     tslib: ^2.1.0
   peerDependencies:
-    graphql: ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
-  checksum: b15162a3d62f17b9b79302445b9ee330e041582f1c7faca74b9dec5daa74272c906ec1c34e1c50592bb6215e5c3eba80a309103f6ba9e4c1cddc350c46f010df
+    graphql: ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
+  checksum: c27adc8d1ec5f924dd9bd936ad4346d67c8a3e275ff4933428d98f82dd9e2b39c41c4dfa134f06b5a2794168a55f3b6e1a626c2474263ca7ba699d19ab1d8328
   languageName: node
   linkType: hard
 
@@ -5077,7 +5077,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "next-cloudflare-blog@workspace:."
   dependencies:
-    "@apollo/client": 4.3.7
+    "@apollo/client": 4.3.11
     "@egoist/tailwindcss-icons": 1.9.0
     "@eslint/eslintrc": 3.3.7
     "@eslint/js": 10.0.1
