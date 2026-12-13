@@ -505,12 +505,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@iconify-json/simple-icons@npm:1.2.64":
-  version: 1.2.64
-  resolution: "@iconify-json/simple-icons@npm:1.2.64"
+"@iconify-json/simple-icons@npm:1.2.107":
+  version: 1.2.107
+  resolution: "@iconify-json/simple-icons@npm:1.2.107"
   dependencies:
     "@iconify/types": "*"
-  checksum: b5bec88f39d3e24f40c2f01d9840df5eb4b511b00bd990d82a7f34b713865aa9515b109d5b5bea688021808a8ad85d3d1d42652e196a19f058775abd11394024
+  checksum: f58d9689f8601df0906be4e97e25a5918deb1844e5dd88dbce02ec5f0fe79d4aee29ccb564d4cd2c641594f3620097f8163e6f3fde2da6ee134504b415872849
   languageName: node
   linkType: hard
 
@@ -5082,7 +5082,7 @@ __metadata:
     "@eslint/eslintrc": 3.3.7
     "@eslint/js": 10.0.1
     "@iconify-json/mdi": 1.2.3
-    "@iconify-json/simple-icons": 1.2.64
+    "@iconify-json/simple-icons": 1.2.107
     "@icons-pack/react-simple-icons": 13.15.1
     "@playwright/test": 1.65.0
     "@tailwindcss/postcss": 4.3.5
